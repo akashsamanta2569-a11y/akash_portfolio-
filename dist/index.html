@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Akash Samanta — Backend Developer &amp; AI/ML Student</title>
+<meta name="description" content="Explore Akash Samanta’s Python backends, machine learning projects and campus work at Brainware University in West Bengal.">
+<meta name="theme-color" content="#060606">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" as="font" href="manrope.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/eclipse.webp">
+<link rel="stylesheet" href="style.css">
+<script src="boot.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 73 34"><path fill="currentColor" stroke="none" d="M0 33 17 1h8L9 33zm13 0L26 8l11.5 25h-9L25 24l-4 9zM66 1l-4 7H44a3 3 0 0 0 0 6h8c13 0 11 19-1 19H40l-3.3-7H51a2.8 2.8 0 0 0 0-5h-8C30 21 30 1 44 1z"/><circle fill="#ffa442" stroke="none" cx="67.5" cy="29.2" r="3.9"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6q1 1 2 0l8-6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.4 11.4 0 0 0-3.61 22.22c.57.11.78-.24.78-.55v-2.13c-3.18.69-3.85-1.36-3.85-1.36-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.34.96.11-.74.4-1.25.73-1.54-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.03 0 0 .96-.31 3.14 1.17a10.81 10.81 0 0 1 5.72 0c2.18-1.48 3.13-1.17 3.13-1.17.63 1.57.24 2.74.12 3.03.73.8 1.18 1.82 1.18 3.07 0 4.39-2.68 5.35-5.23 5.63.41.36.78 1.06.78 2.14v3.14c0 .31.2.67.79.55A11.4 11.4 0 0 0 12 .8Z"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.6 9v10.4H8V9Zm1.7-5.3a1.93 1.93 0 1 0 0 3.86 1.93 1.93 0 1 0 0-3.86ZM10 9v10.4h3.3v-5.2q0-2.7 1.94-2.7 1.76 0 1.76 2.6v5.3h3.27v-6.05q0-4.68-3.95-4.68-2.07 0-3.12 1.7V9Z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M1 2h6.9l5.4 7.3L19.6 2h2.6l-7.7 8.9L23 22h-6.9l-5.9-7.8L3.5 22H1l8-9.4Zm3.6 1.8L17 20.2h2.4L7 3.8Z"/></symbol>
+</svg>
+<div id="intro-screen" aria-label="Portfolio introduction" role="region">
+  <div class="intro-mark">
+    <div class="orbit">
+      <svg class="ring" viewBox="0 0 240 240" aria-hidden="true">
+        <defs><linearGradient id="flare" x1="0" y1="0" x2="0.84" y2="1"><stop stop-color="#683413"/><stop offset=".55" stop-color="#f98918"/><stop offset="1" stop-color="#fff3bc"/></linearGradient></defs>
+        <circle cx="120" cy="120" r="109" pathLength="100" stroke="url(#flare)"/>
+      </svg>
+      <svg class="intro-logo" aria-hidden="true"><use href="#logo"/></svg>
+    </div>
+    <p role="status">Loading portfolio</p>
+  </div>
+  <button type="button" class="skip-intro">Skip intro</button>
+</div>
+<div id="page">
+<a href="#work" class="skip">Skip to projects</a>
+<header><div class="bar frame">
+<a class="logo" href="#home" aria-label="Akash Samanta, home"><svg><use href="#logo"/></svg></a>
+<nav id="nav" aria-label="Portfolio"><a href="#home" aria-current="location">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a></nav>
+<div class="end"><a class="pill talk" href="#contact"><svg><use href="#mail"/></svg>Let’s talk</a><button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button></div>
+</div></header>
+<main>
+<section id="home" class="hero">
+<div class="sky" aria-hidden="true"><img src="img/eclipse.webp" alt="" fetchpriority="high"><div class="sparks"></div></div>
+<div class="intro frame">
+<p class="status"><i></i> Open to 2027 internships</p>
+<h1><span>Akash</span> <span>Samanta<b>.</b></span></h1>
+<p class="role">Backend Developer <em>/</em> AI &amp; ML Student</p>
+<div class="actions"><a class="pill light" href="#work"><svg><use href="#grid"/></svg>View work</a><a class="pill" href="Akash-Samanta-Resume.pdf" download><svg><use href="#download"/></svg>Résumé</a></div>
+</div>
+<div class="footline frame">
+<div class="socials">
+<a href="https://github.com/akashsamanta2569-a11y" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+<a href="https://www.linkedin.com/in/akash-samanta-a3331b371/" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+<a href="https://x.com/AkashSaman46237" aria-label="X"><svg><use href="#x"/></svg></a>
+</div>
+<a class="scroll" href="#work"><span class="mouse"></span>Scroll to explore</a>
+<button class="sound" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="sound-label">Sound off</span></button>
+</div>
+</section>
+<section id="work" class="frame block">
+<p class="label">Engineering portfolio</p><h2>Selected work<b>.</b></h2>
+<div class="projects">
+<article class="project reveal"><div class="shot"><img src="img/memoryvault.webp" width="1600" height="900" loading="lazy" alt="MemoryVault AI interface"></div>
+ <div class="caption"><p class="kind">Applied AI · Family care</p><h3>MemoryVault AI</h3><p>A browser demo for capturing, searching, and backing up notes. The full-stack project uses FastAPI and MongoDB.</p><button class="detail" aria-haspopup="dialog" aria-label="View MemoryVault AI details">View project <span>+</span></button></div>
+ <template><img src="img/memoryvault.webp" width="1600" height="900" alt="MemoryVault AI interface"><div class="information"><p class="kind">Applied AI · Family care</p><h2 id="current-project">MemoryVault AI</h2><p>I designed the FastAPI service layer, MongoDB data model, and JWT authentication for the family archive. In the browser demo, I gave the sample vault and personal notebook separate stores. Try saving a note in each. A reload keeps your personal note and resets the sample vault.</p><p class="tech">FastAPI · MongoDB · Python · JWT</p><div class="links">
+<a class="pill" href="memoryvault/index.html#demo" target="_blank" rel="noopener">Try MemoryVault</a>
+<a class="pill" href="https://github.com/akashsamanta2569-a11y/memoryvault-ai" target="_blank" rel="noopener">GitHub</a>
+<a class="pill" href="memoryvault/case-study.html" target="_blank" rel="noopener">Read case study</a>
+</div></div></template></article>
+<article class="project reveal"><div class="shot"><img src="img/landguard.webp" width="1600" height="900" loading="lazy" alt="LandGuard AI interface"></div>
+ <div class="caption"><p class="kind">Computer vision · SIH 2026</p><h3>LandGuard AI</h3><p>Spotting changes in land boundaries with satellite imagery.</p><button class="detail" aria-haspopup="dialog" aria-label="View LandGuard AI details">View project <span>+</span></button></div>
+ <template><img src="img/landguard.webp" width="1600" height="900" alt="LandGuard AI interface"><div class="information"><p class="kind">Computer vision · SIH 2026</p><h2 id="current-project">LandGuard AI</h2><p>I led the team and built satellite-image comparison, parcel-boundary alerts, and backend endpoints. I checked detected changes against parcel polygons so a reviewer could locate the affected boundary on a map. Our team built and presented the geospatial prototype. Brainware University nominated the team for SIH 2026 and named me team lead.</p><p class="tech">OpenCV · NumPy · FastAPI</p><div class="links">
+<a class="pill" href="https://landguard-ai-frontend.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+<a class="pill" href="https://github.com/akashsamanta2569-a11y/SIH26017-LandGuard-AI" target="_blank" rel="noopener">GitHub</a>
+<a class="pill" href="achievement-evidence/sih-2026-nomination.png" target="_blank" rel="noopener">View nomination excerpt</a>
+</div></div></template></article>
+<article class="project reveal"><div class="shot"><img src="img/real-estate.webp" width="1600" height="900" loading="lazy" alt="Kolkata Real Estate AI interface"></div>
+ <div class="caption"><p class="kind">Machine learning · Prototype</p><h3>Kolkata Real Estate AI</h3><p>A property price estimator for Kolkata homebuyers.</p><button class="detail" aria-haspopup="dialog" aria-label="View Kolkata Real Estate AI details">View project <span>+</span></button></div>
+ <template><img src="img/real-estate.webp" width="1600" height="900" alt="Kolkata Real Estate AI interface"><div class="information"><p class="kind">Machine learning · Prototype</p><h2 id="current-project">Kolkata Real Estate AI</h2><p>I built a preprocessing pipeline and trained a linear regression model to estimate prices from property features. A Next.js interface sends the inputs to a FastAPI endpoint and displays the estimate. The prototype uses synthetic data.</p><p class="tech">Python · Scikit-learn · FastAPI · Next.js</p><div class="links">
+<a class="pill" href="https://github.com/akashsamanta2569-a11y/kolkata-real-estate-ai" target="_blank" rel="noopener">GitHub</a>
+</div></div></template></article>
+<article class="project reveal"><div class="shot"><img src="img/aadhaargati.webp" width="1600" height="900" loading="lazy" alt="AadhaarGati interface"></div>
+ <div class="caption"><p class="kind">Data engineering · UIDAI hackathon</p><h3>AadhaarGati</h3><p>Finding regional patterns in Aadhaar enrolment data.</p><button class="detail" aria-haspopup="dialog" aria-label="View AadhaarGati details">View project <span>+</span></button></div>
+ <template><img src="img/aadhaargati.webp" width="1600" height="900" alt="AadhaarGati interface"><div class="information"><p class="kind">Data engineering · UIDAI hackathon</p><h2 id="current-project">AadhaarGati</h2><p>I prepared enrolment data in Pandas and built the query layer with SQLAlchemy and SQLite. A Flask dashboard uses interactive charts to help teams compare regions and investigate spikes in demand.</p><p class="tech">Pandas · SQLAlchemy · Chart.js</p><div class="links">
+<a class="pill" href="https://github.com/akashsamanta2569-a11y/uidai-aadhaar-enrolment-dashboard" target="_blank" rel="noopener">GitHub</a>
+</div></div></template></article>
+<article class="project reveal"><div class="shot"><img src="img/trustchain.webp" width="1600" height="900" loading="lazy" alt="TrustChain interface"></div>
+ <div class="caption"><p class="kind">Backend · Prototype</p><h3>TrustChain</h3><p>Checking the authenticity of a skill badge with a QR code.</p><button class="detail" aria-haspopup="dialog" aria-label="View TrustChain details">View project <span>+</span></button></div>
+ <template><img src="img/trustchain.webp" width="1600" height="900" alt="TrustChain interface"><div class="information"><p class="kind">Backend · Prototype</p><h2 id="current-project">TrustChain</h2><p>I designed a verification flow for student and hackathon credentials. Scanning a QR code sends a signed payload to a Flask endpoint, where the app checks it against the stored badge record.</p><p class="tech">Python · Flask · SQLite</p><div class="links">
+<a class="pill" href="https://github.com/akashsamanta2569-a11y/TrustChain0.3" target="_blank" rel="noopener">GitHub</a>
+</div></div></template></article>
+</div>
+<aside class="writing reveal"><p class="kind">Engineering notes</p><h3><a href="memoryvault/case-study.html">How MemoryVault keeps personal notes separate from sample data</a></h3><a class="pill" href="memoryvault/case-study.html">Read article</a></aside>
+</section>
+<section id="about" class="frame block bio">
+<div class="portrait reveal"><img loading="lazy" src="img/akash.webp" alt="Akash Samanta" width="1024" height="1024"></div>
+<div class="reveal"><p class="label">About me</p><h2>Behind the work<b>.</b></h2>
+<p>I’m Akash, a computer science student at Brainware University in West Bengal. I’m studying AI and machine learning, with graduation expected in 2029.</p>
+<p>I like working where the model meets the application. For LandGuard, that meant turning changes in satellite images into alerts people could review on a map.</p>
+<dl><dt>Backend</dt><dd>Python, FastAPI, Flask, PostgreSQL</dd><dt>Applied ML</dt><dd>OpenCV, Scikit-learn, Pandas, NumPy</dd><dt>Frontend</dt><dd>TypeScript, React, Next.js</dd></dl></div>
+</section>
+<section id="experience" class="frame block">
+<p class="label">Campus &amp; community</p><h2>Experience<b>.</b></h2>
+<div class="history reveal">
+<details><summary>Google Student Ambassador<small>2026 – 2027</small></summary><p>I ran student workshops on Gemini and Nano Banana. The Google Student Ambassador Program named me a Task 1 winner for reaching 50 or more participants early. I’ve been selected as a West Bengal Connector for 2027.</p><a href="certificates/gsa-2026-semester1.webp">Participation certificate</a><br><a href="achievement-evidence/google-ambassador-task-1.png" target="_blank" rel="noopener">View Task 1 announcement excerpt</a></details>
+<details><summary>GeeksforGeeks Campus Mantri<small>2026</small></summary><p>I spent six months connecting Brainware students with coding contests and practice sessions. I finished at national rank 47 in the 2026 batch.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535223884510498817/">View activity</a></details>
+<details><summary>Kshitij Campus Ambassador<small>2027 campaign</small></summary><p>I help students at my university discover technical workshops and competitions at IIT Kharagpur’s annual tech festival.</p></details>
+<details><summary>CampusX Founder &amp; Organizer<small>Ongoing</small></summary><p>I coordinate a volunteer community where students from different colleges share hackathons, find teammates and join coding sprints.</p></details>
+<details><summary>Cyber Club Contributor<small>2024 – present</small></summary><p>I contribute to peer sessions on Linux, security fundamentals and backend scripting, and help students prepare for hackathons.</p></details>
+<details class="certs"><summary>Credentials &amp; workshops<small>12 credentials</small></summary><div class="list">
+<a href="https://www.credly.com/badges/de3fee77-2a53-43b7-abc7-25956133a0c4" target="_blank" rel="noopener">Building AI-Powered Search with MongoDB Vector Search<small>MongoDB, Inc</small></a>
+<a href="https://www.credly.com/badges/f59ff8bb-eb31-4ffb-93aa-40a844c61b6f" target="_blank" rel="noopener">Building RAG Apps Using MongoDB<small>MongoDB, Inc</small></a>
+<a href="https://www.credly.com/badges/daf367d8-9410-48df-b6e6-e4196086bfc7" target="_blank" rel="noopener">MongoDB Indexing Design Fundamentals<small>MongoDB, Inc</small></a>
+<a href="https://www.credly.com/badges/8b7750e2-29b1-417d-8e90-2e1407e1dd50" target="_blank" rel="noopener">CRUD Operations in MongoDB<small>MongoDB, Inc</small></a>
+<a href="https://www.credly.com/badges/b8958aae-e578-4f38-a049-db9bc3f66ca5" target="_blank" rel="noopener">MongoDB Schema Design Patterns and Anti-patterns Skill Badge<small>MongoDB, Inc</small></a>
+<a href="https://www.credly.com/badges/05732a7f-50b5-4129-be5e-23613f415b68" target="_blank" rel="noopener">MongoDB Overview: Core Concepts and Architecture<small>MongoDB, Inc</small></a>
+<a href="https://www.credly.com/badges/22e7905f-d547-45ff-aa03-8d0ce44a7972" target="_blank" rel="noopener">From Relational Model (SQL) to MongoDBs Document Model<small>MongoDB, Inc</small></a>
+<a href="certificates/gdg-kochi-gemini-alloydb.webp" target="_blank" rel="noopener">Building Real-Time Surplus Engine with Gemini &amp; AlloyDB<small>Google Developer Groups Cloud • Kochi</small></a>
+<a href="certificates/kshitij-kolkata-tech-workshop.webp" target="_blank" rel="noopener">Kolkata Tech Workshop (Kshitij 2027)<small>Kshitij, IIT Kharagpur</small></a>
+<a href="credentials/genai.webp" target="_blank" rel="noopener">Introduction to Generative AI<small>Simplilearn SkillUp</small></a>
+<a href="credentials/texibition.webp" target="_blank" rel="noopener">The XiBit at TEXIBITION 2K26<small>Brainware University</small></a>
+<a href="achievement-evidence/unstop-30-day-streak.png" target="_blank" rel="noopener">30-Day Problem of the Day Streak<small>Unstop Practice · Confirmation email excerpt</small></a>
+</div></details></div></section>
+<section id="contact" class="contact">
+<div class="frame reveal">
+<p class="label">Contact</p><h2>Let’s talk<b>.</b></h2>
+<p>I’m open to backend and applied AI internships in 2027.</p>
+<div class="email"><a href="mailto:akashsamanta2569@gmail.com" aria-label="Open Email App for akashsamanta2569@gmail.com" title="Open Email App">akashsamanta2569@gmail.com</a><button class="pill copy" aria-live="polite">Copy email</button></div>
+</div>
+</section>
+</main>
+<footer class="frame"><a class="logo" href="#home" aria-label="Back to top"><svg><use href="#logo"/></svg></a><div class="network">
+<a href="https://github.com/akashsamanta2569-a11y">GitHub</a><a href="https://www.linkedin.com/in/akash-samanta-a3331b371/">LinkedIn</a><a href="https://builder.aws.com/community/@akashs005">AWS Builder Center</a><a href="https://medium.com/@akashsamanta2569">Medium</a><a href="https://substack.com/@akashsamanta1">Substack</a><a href="https://stackoverflow.com/users/33370496/akash-samanta">Stack Overflow</a><a href="https://linktr.ee/akashsamanta2569">Linktree</a></div>
+<a href="#home">Back to top</a></footer>
+<dialog aria-labelledby="current-project"><button class="close" aria-label="Close project">×</button><div class="contents"></div></dialog>
+</div>
+</body></html>

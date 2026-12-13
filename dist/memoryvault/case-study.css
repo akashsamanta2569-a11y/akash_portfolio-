@@ -1,0 +1,12 @@
+.case-study { max-width: 790px; margin: auto; padding: 34px 22px 60px; }
+.case-study nav, .case-study footer { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+.case-study nav a, .case-study footer a { color: var(--lavender); text-decoration: underline; text-underline-offset: 4px; }
+.case-study header { padding-block: clamp(44px, 9vw, 92px) 36px; }
+.case-study h1 { font-size: clamp(2.75rem, 9vw, 5rem); line-height: 1.05; letter-spacing: -.07em; margin-block: 11px; }
+.case-study header > p:last-child { font-size: 1.2rem; color: var(--muted); }
+.case-study section { padding-block: 24px; border-top: 1px solid var(--line); }
+.case-study section p { margin-block: 10px; color: #c4c7db; }
+.pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 10px; padding: 0; list-style: none; }
+.pipeline li { padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.pipeline span { display: block; margin-top: 4px; color: var(--muted); font-size: .9rem; }
+.case-study footer { margin-top: 20px; }

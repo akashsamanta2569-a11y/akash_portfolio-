@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Architecture and engineering decisions behind the MemoryVault browser prototype.">
+  <title>MemoryVault case study | Akash Samanta</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+  <main class="case-study">
+    <nav aria-label="Case study navigation"><a href="../#work">← Portfolio projects</a><a href="./index.html#demo">Open live demo ↗</a></nav>
+    <header>
+      <p class="eyebrow">ENGINEERING CASE STUDY</p>
+      <h1>MemoryVault AI</h1>
+      <p>A browser-local notebook with a separate sample vault and portable JSON backups.</p>
+    </header>
+    <section>
+      <h2>Problem and scope</h2>
+      <p>The original full-stack project explores personalized recall and caregiver support. Its repository documents Next.js, FastAPI, MongoDB, JWT authentication, and Gemini-assisted retrieval. The web prototype focuses on the underlying capture-and-retrieval workflow. It lets a reviewer create, search, categorize, favorite, and restore notes without setting up an account.</p>
+    </section>
+    <section>
+      <h2>Architecture</h2>
+      <ol class="pipeline" aria-label="Application data flow">
+        <li><strong>Hash router</strong><span>Opens the sample or personal vault.</span></li>
+        <li><strong>State and storage</strong><span>Sample notes live in memory. Personal notes use localStorage.</span></li>
+        <li><strong>Collection view</strong><span>Search, filters, and favorites select which entries appear.</span></li>
+      </ol>
+      <p>A native dialog handles creation, editing, and confirmed deletion. JSON export packages the personal vault in a versioned format. Import validates the entire file and merges missing IDs while preserving existing entries.</p>
+    </section>
+    <section>
+      <h2>Challenges and trade-offs</h2>
+      <p>A demo needs to be interactive without affecting personal data. Separate state keeps sample edits temporary. A versioned backup makes the personal vault portable even though browser storage is tied to one origin.</p>
+      <p>Note content goes through text nodes. The browser stores notes and JSON backups in plain text. Simultaneous writes in separate tabs can race because localStorage offers no transaction around a read and write.</p>
+    </section>
+    <section>
+      <h2>Outcome and limits</h2>
+      <p>The result is a self-contained workflow a reviewer can try immediately. The browser demo runs independently of the original full-stack application and is limited to organizing, searching and backing up notes.</p>
+    </section>
+    <footer><a href="./index.html#demo">Try the sample vault</a><a href="https://github.com/akashsamanta2569-a11y/akash-portfolio-2.0/tree/main/public/memoryvault">Browser demo source</a><a href="https://github.com/akashsamanta2569-a11y/memoryvault-ai">Original full-stack repository</a><a href="https://memoryvault-ai-one.vercel.app/">Original application</a></footer>
+  </main>
+</body>
+</html>
